@@ -1,0 +1,9 @@
+videos/*/frames/
+videos/*/web/
+videos/*/result/
+videos/*/check/
+videos/*/*.mp4
+videos/*/vo/
+__pycache__/
+node_modules/
+.claude/skills/maven-map-v2/models/

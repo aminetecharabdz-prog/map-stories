@@ -1,0 +1,53 @@
+{
+ "name": "two-noons",
+ "lang": "en",
+ "engine": "file",
+ "fps": 60,
+ "lufs": -14,
+ "true_peak": -1.5,
+ "look": "atlas",
+ "quality": 1.5,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "gap": 0.14,
+ "sfx": {
+  "whoosh": [
+   "sfx/whoosh"
+  ],
+  "pop": [
+   "sfx/pop"
+  ],
+  "hit": [
+   "sfx/hit"
+  ],
+  "punch": [
+   "sfx/punch"
+  ],
+  "swish": [
+   "sfx/swish"
+  ],
+  "boing": [
+   "sfx/boing"
+  ],
+  "shot": [
+   "sfx/shot"
+  ],
+  "cheer": [
+   "sfx/cheer"
+  ],
+  "tick": [
+   "sfx/tick"
+  ]
+ },
+ "sfx_off": {
+  "pop": 0,
+  "pin": 0,
+  "stamp": 0,
+  "slam": 0,
+  "hit": 0,
+  "whoosh": 0,
+  "punch": 0,
+  "swish": 0,
+  "boing": 0
+ }
+}
