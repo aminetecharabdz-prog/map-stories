@@ -35,3 +35,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-07 00:31 | trig_01FDA92btAzuMxNdFvMd2n6w | MAP_STORIES_v4 | started
 2026-12-07 00:34 | trig_01FDA92btAzuMxNdFvMd2n6w | MAP_STORIES_v4 | topic | Kentucky Bend (piece of Kentucky reachable by land only through Tennessee; Mississippi loop + New Madrid quakes)
 2026-12-07 00:43 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v3 | done | SF013 Recovery scam ('we found your money, just a $500 release fee'; victims list)
+2026-12-07 00:43 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v3 | done | Your lungs can taste (bitter receptors relax airways; Deshpande 2010)
