@@ -30,3 +30,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-07 00:32 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v3 | topic | Your lungs can taste (bitter taste receptors in airway muscle relax the airways; Deshpande 2010)
 2026-12-07 00:32 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v3 | topic | Google Voice code scam (Marketplace buyer asks for a 6-digit 'prove you're real' code)
 2026-12-07 00:32 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v3 | topic | Fort Ross (Russia's California colony 1812-41, sold to John Sutter right before the Gold Rush)
+2026-12-07 00:32 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v3 | topic | (switched: Google Voice taken by v4) Recovery scam — 'we'll get your lost money back' (scam #2 after scam #1)
