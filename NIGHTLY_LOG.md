@@ -7,3 +7,4 @@ Format: `YYYY-MM-DD HH:MM | PROJECT | video 1/2 | started / done / voice-quota /
 Topics here must never be repeated by any later run of the same project.
 
 2026-12-06 04:08 | SCAM FILES | video 1 | started | (topic TBD)
+2026-12-06 04:22 | SCAM FILES | video 1 | done | SF010 AI voice-clone family emergency call (daughter's cloned voice, fake bail, safe word)
