@@ -4,3 +4,4 @@
 - The Northwest Angle (Minnesota): US land reachable by road only through Canada, from the 1783 Treaty of Paris and Mitchell's wrong map
 - California as an island (1622 Briggs map to the 1747 Spanish decree; Kino's rides; name from a 1510 novel)
 - Fort Ross (1812–41): Russia's California colony, sold to John Sutter for $30,000; debt cleared with Gold Rush–era Sacramento land sales
+- The Kentucky Bend (Fulton County, KY): Kentucky land reachable by road only through Tennessee; surveyors guessed where the line met the Mississippi; 9 people (2020), mail via Tiptonville TN
