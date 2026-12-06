@@ -6,3 +6,4 @@ Format: `YYYY-MM-DD HH:MM | PROJECT | video 1/2 | started / done / voice-quota /
 (date = the night's date in Algeria time, the day the run starts after 01:00).
 Topics here must never be repeated by any later run of the same project.
 
+2026-12-06 04:08 | SCAM FILES | video 1 | started | (topic TBD)
