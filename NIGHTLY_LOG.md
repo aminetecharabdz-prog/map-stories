@@ -21,3 +21,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-06 10:07 | SCAM FILES | v2 | done | SF011 jury-duty warrant call
 2026-12-06 10:38 | INSIDE_JOB_v2 | done | Saccadic masking
 2026-12-06 10:45 | INSIDE_JOB_v1 | done | Chronostasis
+2026-12-07 00:31 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v3 | started
