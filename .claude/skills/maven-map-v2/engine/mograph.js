@@ -191,3 +191,100 @@ export function oldMap(o = {}) {
       X.save(); X.translate((o.x ?? W / 2) + EASE.in(b) * (o.exitX ?? 0), (o.y ?? 820) + (1 - EASE.out(a)) * 260); X.rotate(((o.rot ?? -3) + Math.sin(t * 1.3) * 1.2) * D); X.scale(s, s);
       drawOldMap(t, { ...o, egg: typeof o.egg === 'function' ? o.egg(t) : o.egg }); X.restore(); } });
 }
+
+// ================================================================ v4 kit (California island): horse, parchment California map, royal decree, old book, cactus
+const fitFont = (s, px, maxW) => { X.font = `${px}px Brand`; const tw = X.measureText(s).width; if (tw > maxW) px = Math.floor(px * maxW / tw); X.font = `${px}px Brand`; return px; };
+const inkP = (p, c, lw = 10) => { X.fillStyle = c; X.fill(p); X.strokeStyle = INK; X.lineWidth = lw; X.lineJoin = 'round'; X.stroke(p); };
+// drawHorse(t, {run 0..1, coat, mane}) : side-view horse facing +x, hooves on y=0, ~560 px long. Saddle top at (0,-350).
+export function drawHorse(t, o = {}) {
+  const run = o.run ?? 1, coat = o.coat || '#8a5a33', mane = o.mane || '#3b2414', sp = t * 11, bob = Math.abs(Math.sin(sp)) * 14 * run;
+  X.save(); X.translate(0, -bob); X.lineCap = 'round'; X.lineJoin = 'round';
+  const leg = (hx, hy, ph, far) => { const a = Math.sin(sp + ph) * .55 * run, b = Math.max(0, Math.sin(sp + ph + 1.2)) * .9 * run;
+    X.save(); X.translate(hx, hy); X.rotate(a); X.strokeStyle = INK; X.lineWidth = 50; X.beginPath(); X.moveTo(0, 0); X.lineTo(0, 120); X.stroke(); X.strokeStyle = far ? shadeHex(coat, .78) : coat; X.lineWidth = 34; X.stroke();
+    X.translate(0, 120); X.rotate(-b); X.strokeStyle = INK; X.lineWidth = 40; X.beginPath(); X.moveTo(0, 0); X.lineTo(0, 120 + bob * 0); X.stroke(); X.strokeStyle = far ? shadeHex(coat, .78) : coat; X.lineWidth = 26; X.stroke();
+    X.fillStyle = INK; X.beginPath(); X.roundRect(-22, 112, 44, 26, 6); X.fill(); X.restore(); };
+  leg(-140, -250, Math.PI, true); leg(130, -250, 0, true);
+  // tail
+  const tl = new Path2D(); tl.moveTo(-180, -300); tl.quadraticCurveTo(-300 + Math.sin(sp) * 20, -260, -270 + Math.sin(sp * .5) * 30, -120); tl.quadraticCurveTo(-240, -230, -170, -270); tl.closePath(); inkP(tl, mane, 9);
+  const body = new Path2D(); body.ellipse(0, -290, 200, 92, 0, 0, Math.PI * 2); inkP(body, coat, 11);
+  const neck = new Path2D(); neck.moveTo(110, -340); neck.quadraticCurveTo(200, -420, 230, -500); neck.lineTo(300, -470); neck.quadraticCurveTo(250, -360, 190, -240); neck.closePath(); inkP(neck, coat, 11);
+  X.save(); X.translate(290, -470); X.rotate(.55); const hd = new Path2D(); hd.roundRect(-40, -45, 170, 90, 40); inkP(hd, coat, 11);
+  X.fillStyle = INK; X.beginPath(); X.arc(10, -12, 9, 0, 7); X.fill(); X.beginPath(); X.arc(112, 10, 6, 0, 7); X.fill();
+  const ear = new Path2D(); ear.moveTo(-30, -40); ear.lineTo(-10, -90); ear.lineTo(10, -40); ear.closePath(); inkP(ear, coat, 8); X.restore();
+  const mn = new Path2D(); mn.moveTo(120, -350); mn.quadraticCurveTo(190, -440, 235, -520); mn.lineTo(205, -505); mn.quadraticCurveTo(150, -430, 95, -360); mn.closePath(); inkP(mn, mane, 8);
+  const sd = new Path2D(); sd.roundRect(-80, -385, 150, 50, 18); inkP(sd, '#5a2f18', 9); X.fillStyle = '#c9a23a'; X.fillRect(-10, -340, 20, 70);
+  leg(-150, -240, Math.PI + 1.1, false); leg(140, -240, 1.1, false);
+  X.restore();
+}
+function shadeHex(hex, k) { const n = parseInt(hex.slice(1), 16), f = v => Math.round(Math.max(0, Math.min(255, v * k))); return `rgb(${f(n >> 16)},${f(n >> 8 & 255)},${f(n & 255)})`; }
+// drawCactus(h) : saguaro with ink outline, base at 0
+export function drawCactus(h = 300) {
+  const g = '#3f8f4a', p = new Path2D(); p.roundRect(-34, -h, 68, h, 34); inkP(p, g, 9);
+  const a1 = new Path2D(); a1.moveTo(-30, -h * .45); a1.lineTo(-90, -h * .45); a1.quadraticCurveTo(-110, -h * .45, -110, -h * .55); a1.lineTo(-110, -h * .8); a1.arc(-88, -h * .8, 22, Math.PI, 0); a1.lineTo(-66, -h * .58); a1.lineTo(-30, -h * .58); a1.closePath(); inkP(a1, g, 9);
+  const a2 = new Path2D(); a2.moveTo(30, -h * .6); a2.lineTo(80, -h * .6); a2.lineTo(80, -h * .9); a2.arc(102, -h * .9, 22, Math.PI, 0); a2.lineTo(124, -h * .52); a2.quadraticCurveTo(124, -h * .48, 100, -h * .48); a2.lineTo(30, -h * .48); a2.closePath(); inkP(a2, g, 9);
+}
+// drawCaliMap(t, {strait 0..1, title, label}) : parchment card (720x820) of the west coast; strait>0 cuts California off as an island
+export function drawCaliMap(t, o = {}) {
+  const w = 720, h = 820; X.save(); X.lineJoin = 'round';
+  X.shadowColor = 'rgba(0,0,0,.55)'; X.shadowBlur = 40; X.shadowOffsetY = 16; X.fillStyle = '#efdcb0'; X.beginPath(); X.roundRect(-w / 2, -h / 2, w, h, 18); X.fill(); X.shadowColor = 'transparent';
+  X.strokeStyle = '#6b4a2e'; X.lineWidth = 10; X.stroke();
+  // sea + land inside the frame
+  X.save(); X.beginPath(); X.rect(-w / 2 + 26, -h / 2 + 110, w - 52, h - 136); X.clip();
+  X.fillStyle = '#a9c7cf'; X.fillRect(-w / 2, -h / 2, w, h);
+  X.strokeStyle = 'rgba(47,93,138,.25)'; X.lineWidth = 3; for (let i = 0; i < 9; i++) { X.beginPath(); X.moveTo(-340, -260 + i * 70); for (let x = -340; x < -60; x += 40) X.lineTo(x + 20, -260 + i * 70 + (x % 80 ? 8 : -8)); X.stroke(); }
+  const land = new Path2D(); [[-40, -420], [400, -420], [400, 420], [300, 420], [285, 250], [262, 130], [240, 40], [222, 120], [238, 230], [246, 345], [205, 300], [160, 210], [118, 140], [60, 40], [10, -60], [-25, -180], [-45, -300]].forEach(([x, y], i) => i ? land.lineTo(x, y) : land.moveTo(x, y)); land.closePath();
+  X.fillStyle = '#e3c98f'; X.fill(land); X.strokeStyle = '#6b4a2e'; X.lineWidth = 7; X.stroke(land);
+  X.fillStyle = 'rgba(107,74,46,.22)'; for (let i = 0; i < 14; i++) { const x = 60 + (i * 97) % 300, y = -330 + (i * 151) % 600; X.beginPath(); X.moveTo(x - 22, y + 12); X.lineTo(x, y - 18); X.lineTo(x + 22, y + 12); X.fill(); }
+  const k = clamp(o.strait ?? 0);
+  if (k > 0) { const s = [[240, 40], [232, -60], [200, -170], [168, -270], [150, -420]]; const n = s.length - 1, L = k * n;
+    X.beginPath(); X.moveTo(...s[0]); for (let i = 1; i <= n; i++) { if (i <= L) X.lineTo(...s[i]); else { const u = L - (i - 1); X.lineTo(lerp(s[i - 1][0], s[i][0], u), lerp(s[i - 1][1], s[i][1], u)); break; } }
+    X.lineCap = 'round'; X.strokeStyle = '#6b4a2e'; X.lineWidth = 50; X.stroke(); X.strokeStyle = '#a9c7cf'; X.lineWidth = 36; X.stroke(); }
+  if (o.label !== false) { X.save(); X.translate(110, -110); X.rotate(1.2); fitFont('CALIFORNIA', 46, 300); X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillStyle = '#4a2f1a'; X.fillText('CALIFORNIA', 0, 0); X.restore(); }
+  X.restore();
+  X.strokeStyle = '#6b4a2e'; X.lineWidth = 3; X.strokeRect(-w / 2 + 26, -h / 2 + 110, w - 52, h - 136);
+  { const s = o.title || 'OLD MAP'; fitFont(s, 66, w - 100); X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillStyle = '#4a2f1a'; X.fillText(s, 0, -h / 2 + 58); }
+  X.restore();
+}
+export function caliMap(o = {}) {
+  return add({ kind: 'calimap', t0: when(o.at ?? 0), t1: o.until != null ? when(o.until) : null, z: o.z ?? 55, sfx: o.sfx ?? 'whoosh',
+    draw(t) { const [a, b] = life(this, t, .4, .3); if (a <= 0 || b >= 1) return; const s = (o.s || 1) * back(a) * (1 - EASE.in(b));
+      X.save(); X.translate((o.x ?? W / 2) + EASE.in(b) * (o.exitX ?? 0), (o.y ?? 860) + (1 - EASE.out(a)) * 260); X.rotate(((o.rot ?? -3) + Math.sin(t * 1.3) * 1.2) * D); X.scale(s, s);
+      drawCaliMap(t, { ...o, strait: typeof o.strait === 'function' ? o.strait(t) : o.strait }); X.restore(); } });
+}
+// decree({at, until, lines:[...], seal: time}) : a royal parchment scroll with a crown and a red wax seal that stamps in
+export function decree(o = {}) {
+  return add({ kind: 'decree', t0: when(o.at ?? 0), t1: o.until != null ? when(o.until) : null, z: o.z ?? 55, sfx: o.sfx ?? 'whoosh',
+    draw(t) { const [a, b] = life(this, t, .45, .3); if (a <= 0 || b >= 1) return; const s = (o.s || 1) * (1 - EASE.in(b)), open = EASE.out(a);
+      const w = 760, h = 640 * open + 60; X.save(); X.translate(o.x ?? W / 2, o.y ?? 860); X.rotate((-2 + Math.sin(t * 1.2)) * D); X.scale(s, s);
+      X.shadowColor = 'rgba(0,0,0,.55)'; X.shadowBlur = 40; X.shadowOffsetY = 14; X.fillStyle = '#f3e6c4'; X.fillRect(-w / 2 + 30, -h / 2, w - 60, h); X.shadowColor = 'transparent';
+      X.strokeStyle = INK; X.lineWidth = 9; X.strokeRect(-w / 2 + 30, -h / 2, w - 60, h);
+      for (const y of [-h / 2, h / 2]) { const r = new Path2D(); r.roundRect(-w / 2, y - 30, w, 60, 30); inkP(r, '#e2c98f', 9); }
+      if (open > .6) { X.save(); X.globalAlpha = clamp((open - .6) / .4);
+        // crown
+        X.save(); X.translate(0, -h / 2 + 110); const c = new Path2D(); c.moveTo(-80, 30); c.lineTo(-90, -40); c.lineTo(-45, 0); c.lineTo(0, -55); c.lineTo(45, 0); c.lineTo(90, -40); c.lineTo(80, 30); c.closePath(); inkP(c, '#e8b23a', 8); X.restore();
+        (o.lines || []).forEach((L, i) => { const px = fitFont(L.text, L.size || 70, w - 160); X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillStyle = L.color || '#3a2414'; X.fillText(L.text, 0, -h / 2 + (L.y ?? 220 + i * 95)); });
+        X.restore(); }
+      if (o.seal != null) { const k = clamp((t - when(o.seal)) / .2); if (k > 0) { X.save(); X.translate(230, h / 2 - 110); const sc = lerp(2.2, 1, EASE.out(k)); X.scale(sc, sc); X.globalAlpha = clamp(k * 2);
+        const sl = new Path2D(); for (let i = 0; i < 16; i++) { const an = i / 16 * Math.PI * 2, r = i % 2 ? 62 : 72; i ? sl.lineTo(Math.cos(an) * r, Math.sin(an) * r) : sl.moveTo(r, 0); } sl.closePath(); inkP(sl, '#b4262b', 7);
+        X.fillStyle = '#7d1a1f'; X.beginPath(); X.arc(0, 0, 40, 0, 7); X.fill(); X.restore(); } }
+      X.restore(); } });
+}
+// book({at, until, title, sub, year, x, y}) : an old leather book whose cover opens to a painted island
+export function book(o = {}) {
+  return add({ kind: 'book', t0: when(o.at ?? 0), t1: o.until != null ? when(o.until) : null, z: o.z ?? 55, sfx: o.sfx ?? 'whoosh',
+    draw(t) { const [a, b] = life(this, t, .45, .3); if (a <= 0 || b >= 1) return; const s = (o.s || 1) * back(a) * (1 - EASE.in(b));
+      const w = 560, h = 720; X.save(); X.translate(o.x ?? W / 2, (o.y ?? 860) + (1 - EASE.out(a)) * 240); X.rotate((4 + Math.sin(t * 1.3) * 1.5) * D); X.scale(s, s);
+      X.shadowColor = 'rgba(0,0,0,.55)'; X.shadowBlur = 40; X.shadowOffsetY = 16; X.fillStyle = '#efe3c6'; X.fillRect(-w / 2 + 14, -h / 2 + 14, w, h); X.shadowColor = 'transparent';
+      const cv = new Path2D(); cv.roundRect(-w / 2, -h / 2, w, h, 16); inkP(cv, '#7a2a1f', 11);
+      X.strokeStyle = '#e8b23a'; X.lineWidth = 6; X.strokeRect(-w / 2 + 34, -h / 2 + 34, w - 68, h - 68);
+      // the painted island medallion
+      X.save(); X.translate(0, 80); const md = new Path2D(); md.ellipse(0, 0, 190, 150, 0, 0, 7); inkP(md, '#7fc6d9', 8);
+      const isl = new Path2D(); isl.moveTo(-110, 40); isl.quadraticCurveTo(-90, -60, -10, -70); isl.quadraticCurveTo(70, -90, 110, -20); isl.quadraticCurveTo(140, 50, 60, 70); isl.quadraticCurveTo(-40, 100, -110, 40); inkP(isl, '#e8c26a', 7);
+      X.fillStyle = '#3f8f4a'; for (const [x, y] of [[-40, -20], [20, -40], [60, 10]]) { X.beginPath(); X.moveTo(x - 24, y + 14); X.lineTo(x, y - 26); X.lineTo(x + 24, y + 14); X.closePath(); X.fill(); X.strokeStyle = INK; X.lineWidth = 5; X.stroke(); }
+      X.restore();
+      X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillStyle = '#e8b23a';
+      fitFont(o.title || 'A FANTASY NOVEL', 64, w - 110); X.fillText(o.title || 'A FANTASY NOVEL', 0, -h / 2 + 120);
+      if (o.sub) { fitFont(o.sub, 48, w - 110); X.fillText(o.sub, 0, -h / 2 + 190); }
+      if (o.year) { fitFont(o.year, 70, w - 110); X.fillText(o.year, 0, h / 2 - 90); }
+      X.restore(); } });
+}

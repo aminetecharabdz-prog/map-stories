@@ -2,3 +2,4 @@
 - The Toledo War (1835–36): Michigan vs Ohio over a wrong map, which gave Michigan the Upper Peninsula and The Game
 - The Day of Two Noons (Nov 18, 1883): railroads invented US time zones; Detroit refused; Standard Time Act 1918
 - The Northwest Angle (Minnesota): US land reachable by road only through Canada, from the 1783 Treaty of Paris and Mitchell's wrong map
+- California as an island (1622 Briggs map to the 1747 Spanish decree; Kino's rides; name from a 1510 novel)

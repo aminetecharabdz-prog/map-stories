@@ -17,3 +17,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-06 07:37 | INSIDE JOB | video 2 | started | Saccadic masking (you go blind every time your eyes move)
 2026-12-06 07:38 | INSIDE JOB | video 2 | voice-quota | Saccadic masking (you go blind every time your eyes move; mirror test) — voice pack sent
 2026-12-06 08:37 | MAP STORIES | video 2 | started | California as an island (maps showed it as an island for over a century)
+2026-12-06 09:14 | MAP STORIES | video 2 | done | California as an island (Briggs 1622 map, Kino's rides, 1747 Spanish decree; name from a 1510 novel)
