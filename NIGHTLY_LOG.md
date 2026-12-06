@@ -20,3 +20,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-06 09:14 | MAP STORIES | video 2 | done | California as an island (Briggs 1622 map, Kino's rides, 1747 Spanish decree; name from a 1510 novel)
 2026-12-06 10:07 | SCAM FILES | v2 | done | SF011 jury-duty warrant call
 2026-12-06 10:38 | INSIDE_JOB_v2 | done | Saccadic masking
+2026-12-06 10:45 | INSIDE_JOB_v1 | done | Chronostasis
