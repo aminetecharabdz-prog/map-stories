@@ -33,3 +33,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-07 00:32 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v3 | topic | (switched: Google Voice taken by v4) Recovery scam — 'we'll get your lost money back' (scam #2 after scam #1)
 2026-12-07 00:33 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v4 | topic | Your fingers have zero muscles (forearm muscles pull finger tendons like puppet strings)
 2026-12-07 00:31 | trig_01FDA92btAzuMxNdFvMd2n6w | MAP_STORIES_v4 | started
+2026-12-07 00:34 | trig_01FDA92btAzuMxNdFvMd2n6w | MAP_STORIES_v4 | topic | Kentucky Bend (piece of Kentucky reachable by land only through Tennessee; Mississippi loop + New Madrid quakes)
