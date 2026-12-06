@@ -83,7 +83,7 @@ precision highp float;
 uniform sampler2D base; uniform sampler2D p0; uniform sampler2D p1; uniform sampler2D p2; uniform sampler2D p3; uniform sampler2D p4; uniform sampler2D p5;
 uniform vec4 bb[${NP}]; uniform int np;
 uniform vec2 res; uniform vec2 ctr; uniform float R; uniform float l0; uniform float ph0; uniform float t;
-uniform float ocean; uniform float dimv; uniform float sat; uniform float roll; uniform sampler2D mask; uniform float look;
+uniform float ocean; uniform float lakes; uniform float lift; uniform float dimv; uniform float sat; uniform float roll; uniform sampler2D mask; uniform float look;
 out vec4 o;
 const float PI = 3.14159265;
 float h21(vec2 p){ p = fract(p*vec2(123.34, 456.21)); p += dot(p, p+45.32); return fract(p.x*p.y); }
@@ -127,6 +127,10 @@ void main(){
   float water = (1. - land) * smoothstep(.42, .2, lu);
   vec3 sea = look > .5 ? vec3(.10,.34,.41) * (.55 + 2.9*lu) : vec3(.035,.10,.20) * (.8 + 1.4*lu);
   c = mix(c, sea, water*ocean);
+  // inland lakes (config "lakes"): dark bluish pixels on land read as water; "lift" brightens dark land (boreal forest)
+  float lw = land * smoothstep(-.004, .03, c.b - c.g) * smoothstep(.32, .16, lu) * lakes;
+  c = mix(c, sea * 1.1, lw);
+  c *= 1. + lift * (1. - water*ocean) * (1. - lw);
   // grade: a touch more saturation, then dim so graphics pop
   float g = dot(c, vec3(.299,.587,.114)); c = mix(vec3(g), c, sat); c *= dimv;
   if (look > .5) c = pow(c, vec3(1.18)) * .97;   // atlas: calmer desert, a little more contrast
@@ -182,7 +186,7 @@ function drawGlobe(t) {
   gl.uniform4fv(U('bb'), bb); gl.uniform1i(U('np'), use.length);
   gl.uniform2f(U('res'), W, H); gl.uniform2f(U('ctr'), C.cx, C.cy); gl.uniform1f(U('R'), C.k);
   gl.uniform1f(U('l0'), C.l0); gl.uniform1f(U('ph0'), C.p0); gl.uniform1f(U('t'), t); gl.uniform1f(U('roll'), 0);
-  gl.uniform1f(U('look'), LOOK === 'atlas' ? 1 : 0); gl.uniform1f(U('ocean'), CFG.ocean ?? (LOOK === 'atlas' ? .9 : .8)); gl.uniform1f(U('dimv'), dimAt(t)); gl.uniform1f(U('sat'), CFG.sat ?? (LOOK === 'atlas' ? .86 : 1.12));
+  gl.uniform1f(U('look'), LOOK === 'atlas' ? 1 : 0); gl.uniform1f(U('lakes'), CFG.lakes ?? 0); gl.uniform1f(U('lift'), CFG.lift ?? 0); gl.uniform1f(U('ocean'), CFG.ocean ?? (LOOK === 'atlas' ? .9 : .8)); gl.uniform1f(U('dimv'), dimAt(t)); gl.uniform1f(U('sat'), CFG.sat ?? (LOOK === 'atlas' ? .86 : 1.12));
   gl.drawArrays(gl.TRIANGLES, 0, 3);
 }
 
