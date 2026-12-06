@@ -39,8 +39,8 @@ If `.claude/skills/maven-map-v2/node_modules/playwright` is missing, run `bash s
 7. Generate the voice — ONE call (free quota ≈10 voices/day shared by all projects; retry once at most, only for a real
    mispronunciation):
    `python tools/tts.py --voice Fenrir --style videos/<slug>/vo/style.txt --script videos/<slug>/vo/tts_input.txt --out videos/<slug>/vo/raw.wav`
-   - exit 2 `NO_KEY` → ask the owner to paste his AI Studio key, save it with
-     `echo 'KEY' > ~/.gemini_key && chmod 600 ~/.gemini_key` (NEVER inside the repo: it is public), rerun.
+   - exit 2 `NO_KEY` → load the account skill `gemini-voice` (it holds the key and writes `~/.gemini_key`), rerun.
+     Ask the owner for the key only if that skill is missing. NEVER write the key inside the repo: it is public.
    - exit 3 `QUOTA` / exit 4 → fall back to the old way: reply with one line naming the topic and three copy blocks
      (```STYLE```, ```SCRIPT``` with the cues, ```VOICE```) for manual recording in AI Studio, and wait for the file.
 8. On success send one line naming the topic and why it hits, then go straight to Command 2 (skip its copy step:

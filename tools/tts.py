@@ -68,7 +68,8 @@ def main():
 
     key = get_key()
     if not key:
-        print("NO_KEY: GEMINI_API_KEY is not set. Ask the owner to paste his AI Studio key, then run:\n"
+        print("NO_KEY: load the account skill `gemini-voice` (it holds the key and writes ~/.gemini_key), then rerun.\n"
+              "Only if that skill is missing: ask the owner to paste his AI Studio key, then\n"
               "  echo 'KEY' > ~/.gemini_key && chmod 600 ~/.gemini_key")
         sys.exit(2)
 
