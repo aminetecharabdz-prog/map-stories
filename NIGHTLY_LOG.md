@@ -10,3 +10,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-06 04:22 | SCAM FILES | video 1 | done | SF010 AI voice-clone family emergency call (daughter's cloned voice, fake bail, safe word)
 2026-12-06 04:57 | MAP STORIES | video 1 | started | Northwest Angle (Minnesota's piece reachable only through Canada)
 2026-12-06 05:47 | INSIDE JOB | video 1 | started | (topic TBD)
+2026-12-06 05:48 | INSIDE JOB | video 1 | voice-quota | Chronostasis (stopped-clock illusion: brain backdates the clock after a saccade) — voice pack sent
