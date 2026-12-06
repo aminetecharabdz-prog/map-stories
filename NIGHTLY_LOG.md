@@ -1,0 +1,8 @@
+# Nightly automatic videos — log
+
+Shared by the scheduled tasks for SCAM FILES, MAP STORIES and INSIDE JOB (01:00–09:00 Algeria).
+One line per event. Always `git pull --rebase` before appending, then commit + push right away.
+Format: `YYYY-MM-DD HH:MM | PROJECT | video 1/2 | started / done / voice-quota / failed | topic`
+(date = the night's date in Algeria time, the day the run starts after 01:00).
+Topics here must never be repeated by any later run of the same project.
+
