@@ -1,6 +1,5 @@
 # Topic bank: ideas only. Verify every fact before using one. Move a topic to used.md once it is picked.
 - California drawn as an island on European maps for over a century (Kino's overland trips, the 1747 Spanish decree)
-- The Northwest Angle: the piece of Minnesota you can only reach by land through Canada (a treaty written on a wrong map)
 - The Kentucky Bend: a piece of Kentucky cut off by a loop of the Mississippi (and the 1811–12 New Madrid quakes)
 - The State of Franklin (1784–88): the almost 14th state that vanished
 - The Republic of West Florida (1810): a country that lasted 74 days
