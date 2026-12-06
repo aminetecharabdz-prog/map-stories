@@ -89,16 +89,30 @@ def main():
     url = "https://generativelanguage.googleapis.com/v1beta/interactions"
     req = urllib.request.Request(url, data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json", "x-goog-api-key": key})
-    try:
-        with urllib.request.urlopen(req, timeout=300, context=ssl_ctx()) as r:
-            d = json.load(r)
-    except urllib.error.HTTPError as e:
-        msg = e.read().decode(errors="replace")[:800]
-        if e.code == 429:
-            print("QUOTA: daily free voice limit reached (resets ~09:00 Algeria). Fall back to manual AI Studio recording.\n" + msg)
-            sys.exit(3)
-        print(f"API_ERROR {e.code}: {msg}")
-        sys.exit(4)
+    # Several videos may run at the same time: a per-minute 429 (3 voices/min) is retried,
+    # only the per-day limit means QUOTA.
+    import time, random
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(req, timeout=300, context=ssl_ctx()) as r:
+                d = json.load(r)
+            break
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode(errors="replace")[:1500]
+            daily = "perday" in msg.lower().replace("_", "").replace(" ", "") or "per day" in msg.lower()
+            if e.code == 429 and not daily and attempt < 5:
+                wait = 40 + random.randint(0, 40)
+                print(f"rate limited (per minute), retry in {wait}s ...", flush=True)
+                time.sleep(wait)
+                continue
+            if e.code == 429:
+                print("QUOTA: daily free voice limit reached (resets ~09:00 Algeria). Fall back to manual AI Studio recording.\n" + msg[:800])
+                sys.exit(3)
+            if e.code in (500, 502, 503, 504) and attempt < 5:
+                time.sleep(20)
+                continue
+            print(f"API_ERROR {e.code}: {msg[:800]}")
+            sys.exit(4)
 
     blocks = [c for st in d.get("steps", []) if st.get("type") == "model_output"
               for c in st.get("content", []) if c.get("type") == "audio" and c.get("data")]
