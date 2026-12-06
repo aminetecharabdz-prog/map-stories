@@ -6,8 +6,7 @@ Speak to the owner in Arabic. Everything on screen, in the script and in the Tik
 
 ## Usage budget (the owner is on the $20 plan and makes 3 videos a day across several niches)
 - Do not re-read the skill docs or engine files when the API below is enough. Read `references/story-api*.md` only when stuck.
-- Write `story.js` in one pass. Render **one** contact sheet of 16–20 stills, fix everything in **one** pass, then check
-  only the frames you changed. Never re-render the whole film to check a fix.
+- Write `story.js` in one pass. Follow «QUALITY FIRST» below for the stills checks (two full passes). Never re-render the whole film just to check a fix.
 - Render with `python <skill>/scripts/build.py <proj> pframes 60 4` (60 fps, 4 workers in parallel).
 - Keep messages short. No long explanations unless asked.
 
@@ -76,6 +75,24 @@ If `.claude/skills/maven-map-v2/node_modules/playwright` is missing, run `bash s
      then the credit line: Satellite imagery: EOxCloudless 2016 by EOX IT Services GmbH (contains modified Copernicus
      Sentinel data 2016), CC BY 4.0 - https://cloudless.eox.at | Borders: Natural Earth
    - One line in Arabic giving the best posting time for US viewers (for example 7–9 pm ET).
+
+## QUALITY FIRST (owner, 7 Dec 2026: "the map videos are bad, I want VERY strong videos")
+For MAP STORIES, quality beats usage: spend what it takes to make every video clearly better than two-noons.
+- **Strict zoning, so overlap is impossible:** graphics, map labels and characters live only in y 260–1080. Captions live
+  only in the band y 1160–1320, with nothing else in it. Headlines/stamps/counters get their own reserved slot inside the
+  graphics zone, and the graphic is moved or scaled to leave it empty. Never place anything "on top" to save space.
+- **One idea per shot:** max 3 elements on screen (map + one hero graphic + one label). The hero graphic is BIG
+  (at least 40% of the frame width) and clean. No clutter, no tiny props, no decorative filler.
+- **Hook frame 0–2 s:** an instantly readable image: a dramatic map move to the place plus one huge number or word.
+  If a stranger can't tell what is shocking from the first frame, redo it.
+- **Pictures that explain:** every line of the script gets one visual that shows exactly what is said (a route drawn,
+  a border cut, a count rising, a character reacting). Never generic motion for its own sake.
+- **Two QA passes:** stills sheet (one still per second, about 35) → fix everything → a SECOND full stills sheet →
+  fix again. Only render when the second sheet has zero overlaps, zero cut-offs, zero unreadable text.
+- **Self-score before delivery:** rate the final video 1–10 on hook, clarity, design cleanliness and pace. If any score is
+  below 8, fix the weakest part (one more pass) before delivering. Tell the owner the score in one line.
+- **Topic test:** only pick a topic whose shock can be SHOWN on a map in one image (a border, a route, an island, a split).
+  Skip topics that are only interesting as words.
 
 ## LAYOUT LAW (owner, 6 Dec 2026 — the last videos broke it)
 - Text NEVER sits on top of an icon, graphic, prop, map label or character, and no graphic or character ever covers text.
