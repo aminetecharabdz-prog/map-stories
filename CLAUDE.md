@@ -1,6 +1,6 @@
 # MAP STORIES: TikTok channel (US audience, English)
 
-Strange true stories from American history and geography, told on animated satellite maps with 2D cartoon scenes, 30–35 s each (never longer than 35 s).
+Strange true stories from American history and geography, told on animated satellite maps with 2D cartoon scenes, about 35 s each (absolute max 40 s).
 Engine: the skill `.claude/skills/maven-map-v2`, plus our brand layer (`engine/brand.js`) and motion kit (`engine/mograph.js`).
 Speak to the owner in Arabic. Everything on screen, in the script and in the TikTok text is in English.
 
@@ -20,7 +20,7 @@ If `.claude/skills/maven-map-v2/node_modules/playwright` is missing, run `bash s
      and have one human moment for a cartoon scene.
 2. Verify every fact with WebSearch (1–3 searches, "standard" mode). Use numbers only when a source gives them.
    Phrase legends and disputed figures as such ("by one count", "legend says").
-3. Write the script: 80–90 words (30–35 s, NEVER over 35 s; trim pauses or cut lines if the voice comes out longer), one beat per line, in this shape:
+3. Write the script: 80–90 words (aim ≈35 s, absolute max 40 s; trim pauses or cut lines if the voice comes out longer), one beat per line, in this shape:
    - **0–3 s hook:** one impossible-sounding fact. No intro and no "did you know". It must be strong from the very first word.
    - **3–6 s open loop:** a question or a promise that makes viewers stay ("And the reason is…").
    - **By 15–25 s, a comment trigger:** a fair either/or the viewer will want to answer ("Would you have switched?",
