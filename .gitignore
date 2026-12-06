@@ -7,3 +7,8 @@ videos/*/vo/
 __pycache__/
 node_modules/
 .claude/skills/maven-map-v2/models/
+out/
+videos/*/cams.json
+videos/*/cues.json
+videos/*/render.json
+videos/*/shots.json
