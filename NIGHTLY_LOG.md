@@ -28,3 +28,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-07 00:36 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v4 | topic | Google Voice verification code on Marketplace (buyer asks you to read a 6-digit code)
 2026-12-07 00:32 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v3 | started
 2026-12-07 00:32 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v3 | topic | Your lungs can taste (bitter taste receptors in airway muscle relax the airways; Deshpande 2010)
+2026-12-07 00:32 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v3 | topic | Google Voice code scam (Marketplace buyer asks for a 6-digit 'prove you're real' code)
