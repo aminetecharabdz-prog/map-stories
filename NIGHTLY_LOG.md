@@ -48,3 +48,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-08 00:11 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v6 | topic | Unpaid toll text scam ($4.15 'E-ZPass/toll' smishing, 12-hour late fee, card form)
 2026-12-08 00:11 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v6 | topic | You always see your nose (brain filters it out; unconscious inference / sensory adaptation)
 2026-12-08 00:11 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v5 | started
+2026-12-08 00:13 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v5 | topic | Babies don't have real kneecaps (patella is cartilage at birth, ossifies ~age 3-6)
