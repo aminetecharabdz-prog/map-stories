@@ -53,3 +53,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-08 00:12 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v5 | topic | Diomede Islands (US & Russia 2.4 mi apart across the Date Line; Lynne Cox swims into 'tomorrow' 1987)
 2026-12-08 00:12 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v5 | started
 2026-12-08 00:12 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v5 | topic | Wrong-number text ('Hi, is this Mike?') that turns into a months-long pig-butchering crypto scam
+2026-12-08 00:23 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v5 | done | Babies don't have real kneecaps (cartilage at birth, ossifies ages 3-6; kneecap grows inside a tendon)
