@@ -1,0 +1,50 @@
+{
+ "name": "kentucky-bend",
+ "lang": "en",
+ "engine": "file",
+ "fps": 60,
+ "lufs": -14,
+ "true_peak": -1.5,
+ "look": "atlas",
+ "quality": 1.5,
+ "voice": "am_adam",
+ "speed": 1.1,
+ "gap": 0.2,
+ "sfx": {
+  "whoosh": [
+   "../../.claude/skills/maven-map-v2/sfx-default/whoosh"
+  ],
+  "pop": [
+   "../../.claude/skills/maven-map-v2/sfx-default/pop"
+  ],
+  "hit": [
+   "../../.claude/skills/maven-map-v2/sfx-default/hit"
+  ],
+  "punch": [
+   "../../.claude/skills/maven-map-v2/sfx-default/punch"
+  ],
+  "swish": [
+   "../../.claude/skills/maven-map-v2/sfx-default/swish"
+  ],
+  "boing": [
+   "../../.claude/skills/maven-map-v2/sfx-default/boing"
+  ],
+  "tick": [
+   "../../.claude/skills/maven-map-v2/sfx-default/tick"
+  ]
+ },
+ "sfx_off": {
+  "pop": 0,
+  "pin": 0,
+  "stamp": 0,
+  "slam": 0,
+  "hit": 0,
+  "whoosh": 0,
+  "punch": 0,
+  "swish": 0,
+  "boing": 0
+ },
+ "sfx_gain_db": -9,
+ "lakes": 1,
+ "lift": 0.55
+}

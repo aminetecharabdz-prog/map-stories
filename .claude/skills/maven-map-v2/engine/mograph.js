@@ -288,3 +288,45 @@ export function book(o = {}) {
       if (o.year) { fitFont(o.year, 70, w - 110); X.fillText(o.year, 0, h / 2 - 90); }
       X.restore(); } });
 }
+
+// ================================================================ v5 kit (Kentucky Bend): envelope with address + postmark, surveyor's compass on a tripod
+// drawEnvelope(t, {lines:[{text,size,color}], mark: 0..1 (yellow marker under the last line), post: 0..1, postText}) : centred on 0,0, 860 x 520
+export function drawEnvelope(t, o = {}) {
+  const w = 860, h = 520; X.save(); X.lineJoin = 'round'; X.strokeStyle = INK; X.lineWidth = 11;
+  X.fillStyle = 'rgba(0,0,0,.35)'; X.beginPath(); X.roundRect(-w / 2 + 10, -h / 2 + 14, w, h, 22); X.fill();
+  X.fillStyle = '#fbf3df'; X.beginPath(); X.roundRect(-w / 2, -h / 2, w, h, 22); X.fill(); X.stroke();
+  X.save(); X.strokeStyle = 'rgba(16,20,24,.18)'; X.lineWidth = 6; X.beginPath(); X.moveTo(-w / 2 + 14, -h / 2 + 14); X.lineTo(0, 10); X.lineTo(w / 2 - 14, -h / 2 + 14); X.stroke(); X.restore();
+  // postage stamp, top right
+  X.save(); X.translate(w / 2 - 105, -h / 2 + 95); X.rotate(4 * D); X.fillStyle = '#fff'; X.lineWidth = 7; X.beginPath(); X.rect(-62, -74, 124, 148); X.fill(); X.stroke();
+  X.fillStyle = BR.blue; X.fillRect(-48, -60, 96, 120); X.fillStyle = '#fff'; X.beginPath(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 14 : 34, a = -Math.PI / 2 + i * Math.PI / 5; X.lineTo(Math.cos(a) * r, Math.sin(a) * r); } X.closePath(); X.fill(); X.restore();
+  // address lines, fitted to 640 px, lower half
+  const lines = o.lines || []; let y = 40;
+  lines.forEach((L, i) => { let px = L.size || 64; X.font = `${px}px Brand`; const tw = X.measureText(L.text).width; if (tw > 640) px = Math.floor(px * 640 / tw);
+    X.font = `${px}px Brand`; const ww = X.measureText(L.text).width; const yy = y + px * .5;
+    if (i === lines.length - 1 && (o.mark || 0) > 0) { X.save(); X.fillStyle = BR.yellow; X.translate(-40, yy + 4); X.rotate(-2 * D); X.fillRect(-ww / 2 - 18, -px * .58, (ww + 36) * EASE.out(o.mark), px * 1.16); X.restore(); }
+    X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillStyle = L.color || INK; X.fillText(L.text, -40, yy + 6); y += px * 1.25; });
+  // postmark (red ring + text), top left
+  const pk = o.post || 0; if (pk > 0) { X.save(); X.translate(-200, -120); X.rotate(-10 * D); const s = lerp(1.8, 1, EASE.out(pk)); X.scale(s, s); X.globalAlpha = clamp(pk * 2) * .92;
+    let px = 62; X.font = `${px}px Brand`; const tw = X.measureText(o.postText || 'TENNESSEE').width; if (tw > 330) px = Math.floor(px * 330 / tw); X.font = `${px}px Brand`;
+    const bw = Math.min(330, tw) + 50; X.strokeStyle = BR.red; X.lineWidth = 9; X.strokeRect(-bw / 2, -px * .75, bw, px * 1.5); X.lineWidth = 4; X.strokeRect(-bw / 2 + 10, -px * .75 + 10, bw - 20, px * 1.5 - 20);
+    X.fillStyle = BR.red; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillText(o.postText || 'TENNESSEE', 0, 4); X.restore(); }
+  X.restore();
+}
+// envelope({at, until, x, y, s, lines, markAt, postAt, postText}) : pops in with a little tilt, mark/postmark keyed in time
+export function envelope(o = {}) {
+  return add({ kind: 'envelope', t0: when(o.at), t1: o.until != null ? when(o.until) : null, z: o.z ?? 55, sfx: o.sfx ?? 'swish',
+    draw(t) { const [a, b] = life(this, t, .4, .25); if (a <= 0 || b >= 1) return; const s = (o.s || 1) * back(a) * (1 - EASE.in(b));
+      X.save(); X.translate(o.x ?? 540, (o.y ?? 760) + Math.sin(t * 2.2) * 6); X.rotate((Math.sin(t * 1.7) * 1.2 - 2) * D); X.scale(s, s);
+      drawEnvelope(t, { ...o, mark: o.markAt != null ? clamp((t - when(o.markAt)) / .35) : 0, post: o.postAt != null ? clamp((t - when(o.postAt)) / .22) : 0 }); X.restore(); } });
+}
+// drawSurveyCompass(t, {swing}) : 1800s surveyor's compass on a wooden tripod, base at y=0, ~330 px tall, sight vanes along x
+export function drawSurveyCompass(t, o = {}) {
+  X.save(); X.lineJoin = 'round'; X.lineCap = 'round'; X.strokeStyle = INK; const ps = (p, f) => { X.fillStyle = f; X.fill(p); X.stroke(p); };
+  X.lineWidth = 9; for (const [x0, x1] of [[-95, -8], [95, 8], [0, 0]]) { const p = new Path2D(); p.moveTo(x0 - 9, 0); p.lineTo(x1 - 7, -250); p.lineTo(x1 + 7, -250); p.lineTo(x0 + 9, 0); p.closePath(); ps(p, x0 ? '#a8763f' : '#8a5f31'); }
+  X.lineWidth = 8; const head = new Path2D(); head.roundRect(-40, -275, 80, 28, 8); ps(head, '#6b4a26');
+  X.save(); X.translate(0, -300); const plate = new Path2D(); plate.roundRect(-120, -14, 240, 28, 10); ps(plate, '#d9a93a');
+  for (const sx of [-112, 112]) { const v = new Path2D(); v.roundRect(sx - 9, -95, 18, 84, 4); ps(v, '#d9a93a'); X.fillStyle = INK; X.fillRect(sx - 2, -82, 4, 56); }
+  const dial = new Path2D(); dial.ellipse(0, -12, 62, 22, 0, 0, 7); ps(dial, '#fff6da');
+  const sw = Math.sin(t * 3.1) * .5 * (o.swing ?? 1); X.strokeStyle = BR.red; X.lineWidth = 6; X.beginPath(); X.moveTo(-Math.cos(sw) * 46, -12 - Math.sin(sw) * 14); X.lineTo(Math.cos(sw) * 46, -12 + Math.sin(sw) * 14); X.stroke();
+  X.restore(); X.restore();
+}
