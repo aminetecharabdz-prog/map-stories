@@ -73,6 +73,8 @@ def patches(proj):
         pb = [round(lon - ex / 2, 5), round(max(-85, cy0 - ey / 2), 5), round(lon + ex / 2, 5), round(min(85, cy0 + ey / 2), 5)]
         w = min(MAXPX, round(math.radians(pb[2] - pb[0]) * d * cl)); h = min(MAXPX, round(math.radians(pb[3] - pb[1]) * d))
         dd = min(w / (math.radians(pb[2] - pb[0]) * cl), h / math.radians(pb[3] - pb[1]))
+        if dd < 2.2 * BASE_D and any(p['d'] >= dd * .9 and p['bb'][0] <= bb[0] + 2 and p['bb'][2] >= bb[2] - 2 for p in P): continue   # wide view: a big patch here barely beats the globe, reuse the last one
+        if dd < 1.4 * BASE_D: continue                     # no real gain over the 8k globe
         P.append({'bb': pb, 'w': w, 'h': h, 'd': round(dd), 't': round(t, 2)})
     out = []
     for i, p in enumerate(P):
