@@ -59,3 +59,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-08 00:29 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v6 | done | Your left lung is smaller (cardiac notch, 3 vs 2 lobes, lingula 'little tongue' hugs the heart)
 2026-12-08 00:40 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v5 | video built | Diomede Islands
 2026-12-08 00:40 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v5 | done | Diomede Islands (2.4 mi / ~21 h apart across the Date Line; Lynne Cox's 1987 swim into 'tomorrow')
+2026-12-08 00:51 | trig_01FDA92btAzuMxNdFvMd2n6w | MAP_STORIES_v6 | done | Honey War (1839 Missouri vs Iowa strip; 3 bee trees, $1.50 fine, sausage stuffer, deer funeral; Supreme Court 1849 for Iowa)
