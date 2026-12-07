@@ -57,3 +57,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-08 00:26 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v5 | done | SF015 Wrong-number text ('Hi, is this Mike?') → pig-butchering crypto app
 2026-12-08 00:27 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v6 | done | SF014 Unpaid toll text scam ($12.51 smishing, fake portal, bank code adds your card to their phone wallet)
 2026-12-08 00:29 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v6 | done | Your left lung is smaller (cardiac notch, 3 vs 2 lobes, lingula 'little tongue' hugs the heart)
+2026-12-08 00:40 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v5 | video built | Diomede Islands
