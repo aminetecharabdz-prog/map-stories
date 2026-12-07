@@ -52,3 +52,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-08 00:12 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v6 | topic | (switched: nose already in INSIDE JOB LOG) Your left lung is smaller (cardiac notch; 2 lobes vs 3)
 2026-12-08 00:12 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v5 | topic | Diomede Islands (US & Russia 2.4 mi apart across the Date Line; Lynne Cox swims into 'tomorrow' 1987)
 2026-12-08 00:12 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v5 | started
+2026-12-08 00:12 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v5 | topic | Wrong-number text ('Hi, is this Mike?') that turns into a months-long pig-butchering crypto scam
