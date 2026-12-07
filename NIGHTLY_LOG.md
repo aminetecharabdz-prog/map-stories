@@ -50,3 +50,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-08 00:11 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v5 | started
 2026-12-08 00:13 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v5 | topic | Babies don't have real kneecaps (patella is cartilage at birth, ossifies ~age 3-6)
 2026-12-08 00:12 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v6 | topic | (switched: nose already in INSIDE JOB LOG) Your left lung is smaller (cardiac notch; 2 lobes vs 3)
+2026-12-08 00:12 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v5 | topic | Diomede Islands (US & Russia 2.4 mi apart across the Date Line; Lynne Cox swims into 'tomorrow' 1987)
