@@ -438,3 +438,103 @@ export function drawCoinPile(t, o = {}) {
     X.fillStyle = '#f7c23a'; X.beginPath(); X.ellipse(x, y, 34, 14, 0, 0, 7); X.fill(); X.stroke(); X.fillStyle = '#ffe27a'; X.beginPath(); X.ellipse(x - 8, y - 3, 12, 4, 0, 0, 7); X.fill(); }
   X.restore();
 }
+
+// ---------------------------------------------------------------- Honey War kit (bee tree, honey jar, sausage stuffer, deer, haunch, jail bars, grave, old sword)
+// drawBeeTree(t, {fall 0..1, dir 1|-1, bees}) : a big oak with a hive hole and bees; base at 0,0, ~520 tall; fall tips it over around the base
+export function drawBeeTree(t, o = {}) {
+  const f = clamp(o.fall ?? 0), dir = o.dir ?? 1; X.save(); X.lineJoin = 'round';
+  const st = new Path2D(); st.roundRect(-58, -40, 116, 48, 10); inkP(st, '#c79a5b', 7);            // stump (stays)
+  X.fillStyle = '#e8c48a'; X.beginPath(); X.ellipse(0, -40, 52, 12, 0, 0, 7); X.fill();
+  X.rotate(dir * EASE.in(f) * 88 * D);
+  const tr = new Path2D(); tr.moveTo(-50, -36); tr.lineTo(-40, -300); tr.lineTo(40, -300); tr.lineTo(50, -36); tr.closePath(); inkP(tr, '#8a5a33', 9);
+  const hole = new Path2D(); hole.ellipse(4, -190, 20, 30, 0, 0, 7); inkP(hole, '#2a1a0e', 6);
+  X.fillStyle = '#f2a81d'; X.beginPath(); X.ellipse(4, -168, 13, 8, 0, 0, 7); X.fill();                // honey at the lip
+  const cr = new Path2D(); for (const [cx, cy, r] of [[-110, -360, 110], [0, -440, 135], [115, -360, 110], [-60, -300, 90], [70, -300, 90]]) { cr.moveTo(cx + r, cy); cr.arc(cx, cy, r, 0, 7); }
+  X.fillStyle = '#3f8a3a'; X.fill(cr); X.strokeStyle = INK; X.lineWidth = 9; X.stroke(cr); X.fillStyle = '#3f8a3a'; for (const [cx, cy, r] of [[-110, -360, 104], [0, -440, 129], [115, -360, 104], [-60, -300, 84], [70, -300, 84]]) { X.beginPath(); X.arc(cx, cy, r, 0, 7); X.fill(); }
+  X.fillStyle = '#5aa64a'; X.beginPath(); X.ellipse(-30, -480, 60, 26, -.3, 0, 7); X.fill();
+  X.restore();
+  if (o.bees !== false) for (let i = 0; i < 5; i++) { const a = t * (2 + i * .3) + i * 1.3, bx = Math.cos(a) * (60 + i * 12) + 10, by = -190 + Math.sin(a * 1.4) * 40 - f * 120;
+    X.save(); X.translate(bx, by); X.fillStyle = '#ffd23f'; X.strokeStyle = INK; X.lineWidth = 3; X.beginPath(); X.ellipse(0, 0, 11, 8, 0, 0, 7); X.fill(); X.stroke();
+    X.fillStyle = INK; X.fillRect(-3, -7, 4, 14); X.fillStyle = 'rgba(255,255,255,.85)'; X.beginPath(); X.ellipse(-2, -10, 6, 4, -.4, 0, 7); X.fill(); X.restore(); }
+}
+// drawHoneyJar(t, {label}) : a clay honey pot with dripping honey and a dipper; base at 0,0, ~360 tall
+export function drawHoneyJar(t, o = {}) {
+  X.save(); X.lineJoin = 'round';
+  const pot = new Path2D(); pot.moveTo(-110, -250); pot.quadraticCurveTo(-190, -150, -150, -40); pot.quadraticCurveTo(-120, 0, 0, 0); pot.quadraticCurveTo(120, 0, 150, -40); pot.quadraticCurveTo(190, -150, 110, -250); pot.closePath(); inkP(pot, '#d9822b', 10);
+  X.fillStyle = 'rgba(255,255,255,.25)'; X.beginPath(); X.ellipse(-90, -140, 18, 60, .2, 0, 7); X.fill();
+  const rim = new Path2D(); rim.roundRect(-130, -290, 260, 50, 22); inkP(rim, '#b8661f', 9);
+  const hon = new Path2D(); hon.moveTo(-120, -270); hon.lineTo(120, -270); hon.lineTo(120, -250); for (let i = 4; i >= 0; i--) { const x = -120 + i * 60, d = 30 + 26 * Math.abs(Math.sin(t * 1.5 + i)); hon.quadraticCurveTo(x + 30, -250, x + 15, -250 + d); hon.quadraticCurveTo(x, -250, x - 30 + 30, -250); } hon.closePath(); inkP(hon, '#f7b21d', 6);
+  X.save(); X.translate(60, -300); X.rotate(.35); const dp = new Path2D(); dp.roundRect(-8, -160, 16, 170, 6); inkP(dp, '#8a5a33', 6); const hd = new Path2D(); hd.roundRect(-26, -10, 52, 46, 14); inkP(hd, '#c48a3a', 6); X.restore();
+  if (o.label) { const lb = new Path2D(); lb.roundRect(-95, -175, 190, 90, 14); inkP(lb, '#f3e6c4', 7); fitFont(o.label, 64, 160); X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillStyle = INK; X.fillText(o.label, 0, -128); }
+  X.restore();
+}
+// drawSausageStuffer(t) : an old cast-iron crank sausage stuffer (cylinder on legs, crank on top, spout to the right); base at 0,0, ~520 wide
+export function drawSausageStuffer(t, o = {}) {
+  X.save(); X.lineJoin = 'round'; X.lineCap = 'round';
+  for (const lx of [-120, 120]) { X.strokeStyle = INK; X.lineWidth = 34; X.beginPath(); X.moveTo(lx, -120); X.lineTo(lx * 1.25, 0); X.stroke(); X.strokeStyle = '#4b5560'; X.lineWidth = 18; X.stroke(); }
+  const base = new Path2D(); base.roundRect(-170, -150, 340, 40, 12); inkP(base, '#5d6874', 9);
+  const cyl = new Path2D(); cyl.roundRect(-120, -400, 240, 260, 26); inkP(cyl, '#6f7b88', 10);
+  X.fillStyle = 'rgba(255,255,255,.22)'; X.fillRect(-90, -385, 26, 230);
+  for (const y of [-360, -200]) { const b = new Path2D(); b.roundRect(-130, y, 260, 26, 10); inkP(b, '#4b5560', 7); }
+  const sp = new Path2D(); sp.moveTo(110, -190); sp.lineTo(250, -175); sp.lineTo(250, -150); sp.lineTo(110, -155); sp.closePath(); inkP(sp, '#8994a0', 8);
+  const ss = new Path2D(); ss.moveTo(250, -170); for (let i = 0; i < 4; i++) ss.quadraticCurveTo(275 + i * 40, -190 + (i % 2) * 40, 290 + i * 40, -160); ss.lineTo(290 + 3 * 40, -140); for (let i = 3; i >= 0; i--) ss.quadraticCurveTo(275 + i * 40, -130 + (i % 2) * 40, 250 + i * 40, -150); ss.closePath(); inkP(ss, '#c9574a', 7);
+  const rod = new Path2D(); rod.roundRect(-12, -500, 24, 110, 6); inkP(rod, '#8994a0', 6);
+  X.save(); X.translate(0, -500); X.rotate(t * 3); const cr = new Path2D(); cr.roundRect(-10, -10, 150, 20, 10); inkP(cr, '#4b5560', 6); const kn = new Path2D(); kn.roundRect(122, -40, 30, 60, 12); inkP(kn, '#8a5a33', 6); X.restore();
+  X.restore();
+}
+// drawOldSword(t) : a long rusty sword, hilt at 0,0, blade pointing up (-y), ~430 long
+export function drawOldSword(t, o = {}) {
+  X.save(); X.lineJoin = 'round';
+  const bl = new Path2D(); bl.moveTo(-18, -40); bl.lineTo(-14, -390); bl.lineTo(0, -430); bl.lineTo(14, -390); bl.lineTo(18, -40); bl.closePath(); inkP(bl, '#c3c8cc', 8);
+  X.fillStyle = 'rgba(160,82,45,.55)'; for (const [x, y, r] of [[-4, -120, 9], [6, -210, 7], [-6, -300, 8], [4, -360, 5]]) { X.beginPath(); X.arc(x, y, r, 0, 7); X.fill(); }
+  const gd = new Path2D(); gd.roundRect(-70, -52, 140, 22, 10); inkP(gd, '#b8862f', 7);
+  const gr = new Path2D(); gr.roundRect(-13, -32, 26, 90, 8); inkP(gr, '#6b3b1d', 7); const pm = new Path2D(); pm.arc(0, 66, 18, 0, 7); inkP(pm, '#b8862f', 6);
+  X.restore();
+}
+// drawDeer(t, {flinch 0..1}) : a cartoon deer standing, facing +x; hooves at y=0, ~420 long, antlers ~460 tall
+export function drawDeer(t, o = {}) {
+  const fl = clamp(o.flinch ?? 0), c = '#b5763e'; X.save(); X.lineJoin = 'round'; X.lineCap = 'round'; X.translate(0, -Math.sin(fl * Math.PI) * 40);
+  const leg = (x, ph) => { const a = Math.sin(t * 2 + ph) * .04; X.save(); X.translate(x, -190); X.rotate(a); X.strokeStyle = INK; X.lineWidth = 30; X.beginPath(); X.moveTo(0, 0); X.lineTo(0, 190); X.stroke(); X.strokeStyle = c; X.lineWidth = 16; X.stroke(); X.fillStyle = INK; X.fillRect(-11, 176, 22, 16); X.restore(); };
+  leg(-120, 0); leg(110, 1);
+  const tl = new Path2D(); tl.ellipse(-175, -250, 24, 36, -.6, 0, 7); inkP(tl, '#f3e6c4', 6);
+  const bd = new Path2D(); bd.ellipse(0, -230, 170, 75, 0, 0, 7); inkP(bd, c, 9);
+  X.fillStyle = '#e9c08f'; X.beginPath(); X.ellipse(10, -195, 120, 28, 0, 0, 7); X.fill();
+  const nk = new Path2D(); nk.moveTo(100, -270); nk.quadraticCurveTo(150, -340, 160, -400); nk.lineTo(220, -390); nk.quadraticCurveTo(210, -300, 165, -205); nk.closePath(); inkP(nk, c, 9);
+  const hd = new Path2D(); hd.ellipse(205, -410, 62, 40, .25, 0, 7); inkP(hd, c, 8); const sn = new Path2D(); sn.ellipse(258, -392, 26, 20, .3, 0, 7); inkP(sn, '#e9c08f', 6);
+  X.fillStyle = INK; X.beginPath(); X.arc(275, -398, 7, 0, 7); X.fill(); X.beginPath(); X.arc(210, -422, 9, 0, 7); X.fill(); X.fillStyle = '#fff'; X.beginPath(); X.arc(213, -425, 3, 0, 7); X.fill();
+  const er = new Path2D(); er.ellipse(160, -450, 16, 34, -.7, 0, 7); inkP(er, c, 6);
+  X.strokeStyle = INK; X.lineWidth = 16; const ant = () => { X.beginPath(); X.moveTo(190, -440); X.quadraticCurveTo(170, -520, 210, -570); X.moveTo(183, -495); X.lineTo(140, -530); X.moveTo(196, -535); X.lineTo(250, -560); X.stroke(); };
+  ant(); X.strokeStyle = '#e8d2a6'; X.lineWidth = 8; ant();
+  leg(-90, 2); leg(140, 3);
+  X.restore();
+}
+// drawHaunch(t, {label, flip}) : a half of a venison haunch (meat + bone) with a name card stuck in it; centred at 0,0, ~300 wide
+export function drawHaunch(t, o = {}) {
+  X.save(); X.lineJoin = 'round'; if (o.flip) X.scale(-1, 1);
+  const bn = new Path2D(); bn.roundRect(70, -18, 120, 36, 16); bn.arc(195, -16, 20, 0, 7); bn.arc(195, 16, 20, 0, 7); inkP(bn, '#f6efe0', 7);
+  const m = new Path2D(); m.moveTo(80, -40); m.quadraticCurveTo(-20, -150, -140, -90); m.quadraticCurveTo(-170, 0, -140, 90); m.quadraticCurveTo(-20, 150, 80, 40); m.closePath(); inkP(m, '#9c3b2e', 9);
+  X.fillStyle = '#c4574a'; X.beginPath(); X.ellipse(-50, -30, 70, 32, -.3, 0, 7); X.fill();
+  if (o.flip) X.scale(-1, 1);
+  if (o.label) { X.save(); X.translate(0, -175); X.rotate((o.flip ? 5 : -5) * D); X.strokeStyle = INK; X.lineWidth = 7; X.beginPath(); X.moveTo(0, 40); X.lineTo(0, 120); X.stroke();
+    const cd = new Path2D(); cd.roundRect(-150, -55, 300, 100, 16); inkP(cd, '#f3e6c4', 8); fitFont(o.label, 70, 260); X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillStyle = INK; X.fillText(o.label, 0, -2); X.restore(); }
+  X.restore();
+}
+// drawGrave(t, {text}) : a wooden cross grave with a mound and flowers; base at 0,0, ~330 tall; text fitted on the crossbar
+export function drawGrave(t, o = {}) {
+  X.save(); X.lineJoin = 'round';
+  const md = new Path2D(); md.ellipse(0, 0, 230, 60, 0, Math.PI, 0); md.closePath(); inkP(md, '#7a5230', 8);
+  const v = new Path2D(); v.roundRect(-22, -330, 44, 320, 8); inkP(v, '#a8763f', 8);
+  const h = new Path2D(); h.roundRect(-150, -270, 300, 80, 10); inkP(h, '#a8763f', 8);
+  fitFont(o.text || 'R.I.P.', 58, 260); X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillStyle = INK; X.fillText(o.text || 'R.I.P.', 0, -228);
+  for (const [x, c] of [[-150, '#e2263b'], [-95, '#ffd23f'], [120, '#ffffff'], [165, '#e2263b']]) { X.strokeStyle = '#3f8a3a'; X.lineWidth = 6; X.beginPath(); X.moveTo(x, -10); X.lineTo(x, -70); X.stroke();
+    X.fillStyle = c; X.strokeStyle = INK; X.lineWidth = 4; X.beginPath(); for (let k = 0; k < 5; k++) { const a = k * 1.2566 + t; X.moveTo(x, -75); X.arc(x + Math.cos(a) * 12, -75 + Math.sin(a) * 12, 10, 0, 7); } X.fill(); X.stroke(); }
+  X.restore();
+}
+// drawBars(t, {drop 0..1, w, h}) : jail-cell bars that slam down from above into a w x h window centred at 0,0
+export function drawBars(t, o = {}) {
+  const w = o.w || 600, h = o.h || 700, d = EASE.out(clamp(o.drop ?? 1)), y0 = -h / 2 - (1 - d) * h * 1.3;
+  X.save(); X.beginPath(); X.rect(-w / 2 - 20, -h / 2 - 20, w + 40, h + 40); X.clip(); X.translate(0, y0 + h / 2);
+  for (let i = 0; i < 6; i++) { const x = -w / 2 + 30 + i * (w - 60) / 5; X.strokeStyle = INK; X.lineWidth = 34; X.beginPath(); X.moveTo(x, -h / 2); X.lineTo(x, h / 2); X.stroke(); X.strokeStyle = '#7d8590'; X.lineWidth = 20; X.stroke(); X.strokeStyle = 'rgba(255,255,255,.35)'; X.lineWidth = 5; X.beginPath(); X.moveTo(x - 4, -h / 2); X.lineTo(x - 4, h / 2); X.stroke(); }
+  for (const y of [-h / 2 + 20, h / 2 - 20]) { const b = new Path2D(); b.roundRect(-w / 2, y - 22, w, 44, 10); inkP(b, '#5d6874', 9); }
+  X.restore();
+}
