@@ -42,3 +42,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-07 01:26 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v3 | done | Fort Ross (Russia's California colony 1812-41, sold to John Sutter for $30,000; debt paid with Gold Rush-era Sacramento land sales)
 2026-12-08 00:11 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v6 | started
 2026-12-08 00:11 | trig_01FDA92btAzuMxNdFvMd2n6w | MAP_STORIES_v6 | started
+2026-12-08 00:11 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v6 | started
