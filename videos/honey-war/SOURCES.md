@@ -1,0 +1,4 @@
+# Honey War: sources
+- Wikipedia, "Honey War": disputed strip 9.5 miles wide along the whole border; Sullivan Line (1816) vs Brown survey (1837); Clark County sheriff Uriah S. "Sandy" Gregory arrested by Van Buren County, Iowa while collecting Missouri taxes; legend: three honey-bee trees cut; governors Lilburn Boggs (MO) and Robert Lucas (Iowa Territory); no casualties; Missouri v. Iowa (1849) upheld the Sullivan Line. https://en.wikipedia.org/wiki/Honey_War
+- Missouri Conservationist, "War Was NEVER So Sweet" (Jan 1997): about 2,600 sq mi; three bee trees; Iowa fined the cutter $1.50 in absentia; Iowa called up 1,200 men; sausage stuffer among the weapons; a Lewis County (MO) company split a venison haunch, named the halves after the two governors, shot them and held a mock funeral. https://mdc.mo.gov/magazines/conservationist/1997-01/war-was-never-so-sweet
+- Missouri v. Iowa, 48 U.S. 660 (1849). https://en.wikipedia.org/wiki/Missouri_v._Iowa
