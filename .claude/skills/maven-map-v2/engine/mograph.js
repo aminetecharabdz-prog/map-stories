@@ -329,7 +329,9 @@ export function drawSurveyCompass(t, o = {}) {
   const dial = new Path2D(); dial.ellipse(0, -12, 62, 22, 0, 0, 7); ps(dial, '#fff6da');
   const sw = Math.sin(t * 3.1) * .5 * (o.swing ?? 1); X.strokeStyle = BR.red; X.lineWidth = 6; X.beginPath(); X.moveTo(-Math.cos(sw) * 46, -12 - Math.sin(sw) * 14); X.lineTo(Math.cos(sw) * 46, -12 + Math.sin(sw) * 14); X.stroke();
   X.restore(); X.restore();
-// ================================================================ v5 kit (Fort Ross): Russian flag, sailing ship, sea otter, wooden fort, gold nugget, price tag, IOU, coin pile
+}
+
+// ================================================================ v6 kit (Fort Ross): Russian flag, sailing ship, sea otter, wooden fort, gold nugget, price tag, IOU, coin pile
 // sprite(pos, draw(t, it), {at, until, s, rot, bob, sfx, z, enter:'pop'|'up'|'drop'}) : generic hero item (screen {x,y} or map [lon,lat])
 export function sprite(pos, fn, o = {}) {
   return add({ kind: 'sprite', t0: when(o.at ?? 0), t1: o.until != null ? when(o.until) : null, z: o.z ?? 20, sfx: o.sfx ?? 'pop',
