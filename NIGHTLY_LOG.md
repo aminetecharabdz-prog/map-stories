@@ -41,3 +41,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-07 01:03 | trig_01FDA92btAzuMxNdFvMd2n6w | MAP_STORIES_v4 | done | Kentucky Bend (9 people; drive home through Tennessee; surveyors' guess at the Mississippi)
 2026-12-07 01:26 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v3 | done | Fort Ross (Russia's California colony 1812-41, sold to John Sutter for $30,000; debt paid with Gold Rush-era Sacramento land sales)
 2026-12-08 00:11 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v6 | started
+2026-12-08 00:11 | trig_01FDA92btAzuMxNdFvMd2n6w | MAP_STORIES_v6 | started
