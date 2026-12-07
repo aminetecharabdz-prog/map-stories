@@ -58,3 +58,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-08 00:27 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v6 | done | SF014 Unpaid toll text scam ($12.51 smishing, fake portal, bank code adds your card to their phone wallet)
 2026-12-08 00:29 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v6 | done | Your left lung is smaller (cardiac notch, 3 vs 2 lobes, lingula 'little tongue' hugs the heart)
 2026-12-08 00:40 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v5 | video built | Diomede Islands
+2026-12-08 00:40 | trig_01AN4BhKPrVuZmLZP2GeZMXZ | MAP_STORIES_v5 | done | Diomede Islands (2.4 mi / ~21 h apart across the Date Line; Lynne Cox's 1987 swim into 'tomorrow')
