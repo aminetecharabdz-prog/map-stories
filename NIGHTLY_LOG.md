@@ -70,3 +70,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-09 00:09 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v10 | topic | Your pupils grow when you think hard (task-evoked pupillary response; Hess & Polt 1964, Kahneman & Beatty 1966 digit-span)
 2026-12-09 00:17 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v10 | done | Your pupils grow when you think hard (digits 5-3-8-1 test, lens pupil steps, 1966 study, give up = pupils shrink)
 2026-12-09 00:20 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v13 | done | SF017 Task job scam (paid to like videos, real $50 bait, combo task -> negative balance -> crypto deposits unlock another task)
+2026-12-09 00:23 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v14 | done | SF016 Christmas puppy scam (stolen puppy photos, $800 deposit, crate/insurance/vet fees, empty crate)
