@@ -68,3 +68,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-09 00:08 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v10 | started
 2026-12-09 00:09 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v13 | topic | Task job scam (text 'recruiter', paid to rate/like products, small payouts, then crypto deposits to unlock 'combo tasks')
 2026-12-09 00:09 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v10 | topic | Your pupils grow when you think hard (task-evoked pupillary response; Hess & Polt 1964, Kahneman & Beatty 1966 digit-span)
+2026-12-09 00:17 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v10 | done | Your pupils grow when you think hard (digits 5-3-8-1 test, lens pupil steps, 1966 study, give up = pupils shrink)
