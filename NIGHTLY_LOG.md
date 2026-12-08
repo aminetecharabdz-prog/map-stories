@@ -62,3 +62,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-08 00:51 | trig_01FDA92btAzuMxNdFvMd2n6w | MAP_STORIES_v6 | done | Honey War (1839 Missouri vs Iowa strip; 3 bee trees, $1.50 fine, sausage stuffer, deer funeral; Supreme Court 1849 for Iowa)
 2026-12-09 00:09 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v14 | started
 2026-12-09 00:08 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v9 | started
+2026-12-09 00:11 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v14 | topic | Christmas puppy scam (puppy online, deposit, then crate/shipping/insurance fees; puppy never existed)
