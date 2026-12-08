@@ -76,6 +76,13 @@ If `.claude/skills/maven-map-v2/node_modules/playwright` is missing, run `bash s
      Sentinel data 2016), CC BY 4.0 - https://cloudless.eox.at | Borders: Natural Earth
    - One line in Arabic giving the best posting time for US viewers (for example 7–9 pm ET).
 
+## TikTok caption format (owner, 8 Dec 2026 — used by every channel)
+Write it in English, ready to paste, in exactly this order:
+1. **Hook line** (max ~80 characters, the part people see before "more"): the video's hook, with the main search keyword in it.
+2. **1–2 short sentences** of context with the words people would type in TikTok search (natural, no keyword stuffing). Whole caption about 150–300 characters before the hashtags.
+3. **A question** that makes people comment (either/or, or "would you…?").
+4. **4–6 hashtags on the last line:** 2 broad + 2–3 niche/topic + 1 channel tag. No other hashtags in the text.
+
 ## QUALITY FIRST (owner, 7 Dec 2026: "the map videos are bad, I want VERY strong videos")
 For MAP STORIES, quality beats usage: spend what it takes to make every video clearly better than two-noons.
 - **Strict zoning, so overlap is impossible:** graphics, map labels and characters live only in y 260–1080. Captions live
