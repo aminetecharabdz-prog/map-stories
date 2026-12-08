@@ -66,3 +66,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-09 00:08 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v9 | topic | Your ears clean themselves (ear canal skin migrates outward like a conveyor belt; jaw movement helps; cotton swabs push wax back)
 2026-12-09 00:08 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v13 | started
 2026-12-09 00:08 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v10 | started
+2026-12-09 00:09 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v13 | topic | Task job scam (text 'recruiter', paid to rate/like products, small payouts, then crypto deposits to unlock 'combo tasks')
