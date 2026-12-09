@@ -82,3 +82,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-10 00:08 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v15 | topic | Check washing (holiday card check stolen from blue mailbox, ink erased, $235 rewritten to $9,001)
 2026-12-10 00:22 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v16 | done | SF018 Fake parking QR code (sticker over the real code, fake CityPark page, card stolen, ticket anyway; NYC/Tucson warnings)
 2026-12-10 00:23 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v11 | done | Car sick? Your brain thinks you've been poisoned (eyes vs inner ear, poison alarm theory; driver rarely sick because brain predicts moves)
+2026-12-10 00:23 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v12 | done | Babies have a built-in snorkel (high larynx, milk flows around the airway; voice box drops ~5 months; theory: room to talk)
