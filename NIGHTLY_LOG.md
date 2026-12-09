@@ -79,3 +79,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-10 00:08 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v16 | topic | Fake parking QR code sticker on meters/signs (quishing: pay on fake site, card stolen, still get a ticket)
 2026-12-10 00:08 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v12 | topic | Babies can breathe and drink at the same time (high larynx, epiglottis meets soft palate; larynx drops ~3-6 months, then you can't)
 2026-12-10 00:08 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v11 | topic | Car sick? Your brain thinks you've been poisoned (eyes vs inner ear conflict; poison theory, Treisman 1977; drivers rarely get carsick)
+2026-12-10 00:08 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v15 | topic | Check washing (holiday card check stolen from blue mailbox, ink erased, $235 rewritten to $9,001)
