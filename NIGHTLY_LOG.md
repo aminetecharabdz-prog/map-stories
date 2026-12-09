@@ -72,3 +72,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-09 00:20 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v13 | done | SF017 Task job scam (paid to like videos, real $50 bait, combo task -> negative balance -> crypto deposits unlock another task)
 2026-12-09 00:23 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v14 | done | SF016 Christmas puppy scam (stolen puppy photos, $800 deposit, crate/insurance/vet fees, empty crate)
 2026-12-09 00:26 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v9 | done | Your ears clean themselves (ear canal skin migrates outward like a conveyor belt at ~fingernail speed; jaw helps; swabs push wax back)
+2026-12-10 00:07 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v15 | started
