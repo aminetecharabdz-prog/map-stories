@@ -84,3 +84,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-10 00:23 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v11 | done | Car sick? Your brain thinks you've been poisoned (eyes vs inner ear, poison alarm theory; driver rarely sick because brain predicts moves)
 2026-12-10 00:23 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v12 | done | Babies have a built-in snorkel (high larynx, milk flows around the airway; voice box drops ~5 months; theory: room to talk)
 2026-12-10 00:24 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v15 | done | SF019 Check washing ($235 holiday check fished from blue mailbox after last pickup, ink washed, signature stays, rewritten $9,000, cashed in a day; 30-day report window)
+2026-12-11 00:07 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v18 | started
