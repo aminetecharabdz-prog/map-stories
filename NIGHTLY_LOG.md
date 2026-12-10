@@ -87,3 +87,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-11 00:07 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v18 | started
 2026-12-11 00:08 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v18 | topic | Secret Sister / Secret Santa gift exchange chain post (send one $10 gift, get 36 back; pyramid scheme, USPIS/BBB)
 2026-12-11 00:09 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v13 | started
+2026-12-11 00:09 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v13 | topic | Chronostasis: the first second on a clock lasts longer (stopped-clock illusion; brain backfills the eye-jump blur; Yarrow 2001)
