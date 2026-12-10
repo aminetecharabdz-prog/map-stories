@@ -93,3 +93,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-11 00:13 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v14 | topic | Microsaccades + Troxler fading (if your eyes stopped moving, the world would fade; tiny eye jitters refresh vision)
 2026-12-11 00:11 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v17 | topic | $1 card-testing charge (tiny unknown charge = crooks testing your stolen card before the big spree)
 2026-12-11 00:18 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v13 | done | Chronostasis: first second on a clock lasts longer (eye jump blur deleted, clock pasted back in time, ~3 jumps/s, edited video)
+2026-12-11 00:22 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v17 | done | SF021 $1 card-testing charge (bank app $1 WEB SVC, stolen card via hacked store/skimmer, Hood tests $1, CARD LIVE + 0 alerts, -$5,418 spree, call bank + lock card)
