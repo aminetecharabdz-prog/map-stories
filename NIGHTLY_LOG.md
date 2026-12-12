@@ -97,3 +97,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-11 00:22 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v18 | done | SF020 Secret Sister gift exchange (send one $10 gift get 36; pyramid levels to 1.7M, postal inspectors: illegal gambling, strangers have your address; scroll past, buy your own gift)
 2026-12-13 00:07 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v20 | started
 2026-12-13 00:08 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v20 | topic | Fake resale tickets (one screenshot sold to many buyers via Zelle; denied at the gate; tip: transfer in the official app)
+2026-12-13 00:09 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v14 | started
