@@ -103,3 +103,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-13 00:11 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v19 | started
 2026-12-13 00:11 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v15 | topic | Your phone makes you forget to blink (screen focus cuts blink rate ~66%, incomplete blinks, tear film dries; 20-20-20 rule)
 2026-12-13 00:11 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v19 | topic | Fake rental listing (copied real listing, fake landlord 'out of town', deposit via Zelle, can't see inside; three families show up to the same house)
+2026-12-13 00:20 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v15 | done | Your phone makes you forget to blink (15/min normal, screen locks gaze, drops to a third, half blinks dry the bottom of the eye, burn = thirsty not tired, 20-20-20 rule)
