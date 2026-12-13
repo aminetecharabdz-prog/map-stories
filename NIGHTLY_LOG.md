@@ -110,3 +110,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-14 00:09 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v22 | started
 2026-12-14 00:12 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v22 | topic | Fake boss text: 'in a meeting, buy gift cards for the team, send me photos of the codes' (FTC Jan 2026, BBB)
 2026-12-14 00:08 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v16 | started
+2026-12-14 00:09 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v16 | topic | Your appendix isn't useless (bacteria safe house theory: biofilm reserve reboots gut after diarrhea; Bollinger/Parker 2007, Duke)
