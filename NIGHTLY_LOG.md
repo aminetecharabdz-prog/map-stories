@@ -115,3 +115,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-14 00:11 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v21 | started
 2026-12-14 00:11 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v17 | topic | Your muscles remember being strong (myonuclei gained in training stay after detraining; regain faster; Bruusgaard/Gundersen 2010)
 2026-12-14 00:11 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v21 | topic | Mystery package you never ordered + QR note 'scan to see who sent your gift' (brushing + quishing; FTC Aug 2026, FBI)
+2026-12-14 00:20 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v16 | done | Your appendix isn't useless (x-ray belly, good-bacteria meter, stomach bug + diarrhea flush, Duke 2007 safe house lens, bacteria march back out, backup drive)
