@@ -108,3 +108,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-13 00:21 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v20 | done | SF022 Fake resale tickets (comment 'fan' sells 2 seats face value, screenshot, Zelle $300, gate DENIED, woman behind holds same screenshot, sold again and again; real tickets transfer in the official app)
 2026-12-13 00:22 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v19 | done | SF023 Fake rental listing (3 families, 1 house; copied listing, out-of-state 'owner', $2,400 Zelle deposit, keys never come; tip: no tour, no payment)
 2026-12-14 00:09 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v22 | started
+2026-12-14 00:12 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v22 | topic | Fake boss text: 'in a meeting, buy gift cards for the team, send me photos of the codes' (FTC Jan 2026, BBB)
