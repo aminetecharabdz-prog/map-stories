@@ -121,3 +121,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-14 00:24 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v21 | done | SF025 Mystery package + QR (porch drop, NOT ORDERED, label YOUR NAME/1428 MAPLE ST/FROM ?, cheap phone case + 'Surprise! Scan to see who sent your gift', GiftFinder sign-in + card, Hood fishing-rod BAIT + QR steel TRAP, PASSWORD/CARD/HOME, keep the gift never scan)
 2026-12-15 00:07 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v24 | started
 2026-12-15 00:08 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v24 | topic | Fake antivirus renewal invoice ($499 'auto-renewal' email for tech support you never bought; call to cancel -> remote access -> 'refund' typo $4,990 -> send the difference back; FTC, Malwarebytes)
+2026-12-15 00:09 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v18 | started
