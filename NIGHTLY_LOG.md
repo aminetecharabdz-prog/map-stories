@@ -126,3 +126,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-15 00:11 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v23 | started
 2026-12-15 00:11 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v19 | started
 2026-12-15 00:11 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v19 | topic | Your fingerprints help you feel (ridges amplify texture vibrations ~250 Hz for Pacinian corpuscles; Scheibert 2009 Science)
+2026-12-15 00:11 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v23 | topic | Utility shutoff impostor call ('power cut in 30 minutes' in December unless you pay now by Bitcoin ATM/gift card/app; real utilities send notices by mail; hang up, call the number on your bill; FTC, BBB, MN AG)
