@@ -122,3 +122,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-15 00:07 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v24 | started
 2026-12-15 00:08 | trig_019F5Liq1NjkMhw7TUE7A5yA | SCAM_FILES_v24 | topic | Fake antivirus renewal invoice ($499 'auto-renewal' email for tech support you never bought; call to cancel -> remote access -> 'refund' typo $4,990 -> send the difference back; FTC, Malwarebytes)
 2026-12-15 00:09 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v18 | started
+2026-12-15 00:09 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v18 | topic | Fever chills mean your brain turned up the heat (hypothalamus set point raised by prostaglandin E2; you shiver to reach the new target; chills = heating, sweat = fever breaking)
