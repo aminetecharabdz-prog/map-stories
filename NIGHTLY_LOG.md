@@ -125,3 +125,4 @@ Topics here must never be repeated by any later run of the same project.
 2026-12-15 00:09 | trig_01Q3dSHZGaHjM3S9r7ZA41NG | INSIDE_JOB_v18 | topic | Fever chills mean your brain turned up the heat (hypothalamus set point raised by prostaglandin E2; you shiver to reach the new target; chills = heating, sweat = fever breaking)
 2026-12-15 00:11 | trig_01Q5gCxkvZGyN7ozBCm4NK2t | SCAM_FILES_v23 | started
 2026-12-15 00:11 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v19 | started
+2026-12-15 00:11 | trig_01AMoXeePzdkmroosc4QbDuR | INSIDE_JOB_v19 | topic | Your fingerprints help you feel (ridges amplify texture vibrations ~250 Hz for Pacinian corpuscles; Scheibert 2009 Science)
